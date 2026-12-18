@@ -12,7 +12,7 @@
 
 <pre><code><script type="text/javascript">
    window.SDK_OPTIONS = {
-      gameId: "your_game_id_here",
+      gameId: "0gz37b4443io89i4wrozta37xtjscv5v",
       onEvent: function (a) {
          switch (a.name) {
             case "SDK_GAME_PAUSE":
